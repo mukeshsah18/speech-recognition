@@ -1,0 +1,21 @@
+
+# Virtual environment GitHub ma upload nagarne
+.venv/
+
+# Python cache files ignore garne
+__pycache__/
+*.py[cod]
+
+# Jupyter temporary files ignore garne
+.ipynb_checkpoints/
+
+# Personal audio recordings upload nagarne
+recordings/*
+!recordings/.gitkeep
+
+# Environment secrets protect garne
+.env
+.env.*
+
+# Operating system files ignore garne
+.DS_Store
